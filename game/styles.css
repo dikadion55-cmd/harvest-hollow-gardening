@@ -1,0 +1,32 @@
+/* Harvest Hollow — page chrome around the canvas. The game itself draws
+   everything inside the canvas, so this file only centers it. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1d2b1a;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#wrap {
+  width: 1280px;
+  margin: 0 auto;
+  padding: 12px 0 4px;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  cursor: none;
+  background: #2e4a26;
+}
+
+#hint {
+  color: #cfe3b8;
+  font-size: 14px;
+  text-align: center;
+  margin: 8px 0 0;
+  letter-spacing: 0.02em;
+}
